@@ -67,6 +67,7 @@ the database structure.
 
 ## 📁 Repository Structure
 
+```text
 📦 MySQL_Employee_Database
  ┣ 📂 EER_Diagram
  ┃ ┗ 📄 Employee_DB_EER_Diagram.mwb            # EER Model
@@ -76,6 +77,7 @@ the database structure.
  ┣ 📂 MySQL_Script
  ┃ ┗ 📄 DDL_Commands_and_Constraints.sql       # MySQL Script file
  ┗ 📄 README.md                                # Markdown documentation
+```
 
 ---
 
