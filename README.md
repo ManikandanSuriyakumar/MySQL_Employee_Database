@@ -67,19 +67,15 @@ the database structure.
 
 ## 📁 Repository Structure
 
-MySQL_Employee_Database
-│
-├── EER_Diagram
-│   └── Employee_DB_EER_Diagram.mwb
-│   └── Employee_DB_EER_Model.png
-│
-├── MySQL_Report
-│   └── MySQL_Employee_DB_Report.pdf
-│
-├── MySQL_Script/
-│   └── DDL_Commands_and_Constraints.sql
-│
-└── README.md
+📦 MySQL_Employee_Database
+ ┣ 📂 EER_Diagram
+ ┃ ┗ 📄 Employee_DB_EER_Diagram.mwb            # EER Model
+ ┃ ┗ 📄 Employee_DB_EER_Model.png              # EER Model Snapshot
+ ┣ 📂 MySQL_Report
+ ┃ ┗ 📄 MySQL_Employee_DB_Report.pdf           # Project Report Document
+ ┣ 📂 MySQL_Script
+ ┃ ┗ 📄 DDL_Commands_and_Constraints.sql       # MySQL Script file
+ ┗ 📄 README.md                                # Markdown documentation
 
 ---
 
